@@ -1,0 +1,5 @@
+.ingredient-page { padding: 24px 0; }
+.back { margin-bottom: 12px; }
+.dish-header { background: white; padding: 12px; border-radius: 8px; border: 1px solid #ececec; }
+.ingredients-card { margin-top: 12px; padding: 12px; background: white; border-radius: 8px; border: 1px solid #ececec; }
+.ingredients-card ul { margin: 8px 0 0; padding-left: 18px; }

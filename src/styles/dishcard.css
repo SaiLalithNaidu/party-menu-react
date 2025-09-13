@@ -1,0 +1,23 @@
+.dish-card {
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding: 12px;
+  border-radius: 10px;
+  background: white;
+  border: 1px solid #ececec;
+  align-items:center;
+}
+.dish-card.selected {
+  border-color: #1976d2;
+  box-shadow: 0 2px 8px rgba(25,118,210,0.08);
+}
+.dish-left { flex:1; }
+.dish-right { width:92px; display:flex; justify-content:center; }
+.dish-image { width:72px; height:72px; border-radius:8px; overflow:hidden; display:flex; align-items:center; justify-content:center; background:#f0f0f0; }
+.placeholder { font-weight:700; font-size:24px; color:#777; }
+.dish-name-row { display:flex; align-items:center; gap:8px; }
+.dish-name { margin:0; font-size:16px; }
+.type-pill { border:1px solid #ddd; padding:4px 8px; border-radius:12px; font-size:12px; }
+.dish-desc { margin:6px 0 8px; color:#666; }
+.dish-actions { display:flex; gap:8px; }

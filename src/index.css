@@ -11,3 +11,13 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+/* basic reset */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; background: #f7f8fb; color: #222; }
+.container { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+.title { margin: 8px 0 16px; text-align: center; }
+.btn { padding: 8px 12px; border-radius: 6px; border: 1px solid #ccc; background: white; cursor: pointer; }
+.btn.small { padding: 6px 10px; font-size: 14px; }
+.btn.link { background: transparent; border: none; color: #1976d2; text-decoration: underline; cursor: pointer; }
+.btn.primary { background: #1976d2; color: white; border: none; }
+.muted { color: #666; margin-top: 8px; }

@@ -1,0 +1,4 @@
+.filters-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.toggles label { margin-right: 12px; display: inline-flex; gap: 8px; align-items: center; }
+.dish-list { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 12px; }
+.empty { padding: 24px; background: white; border-radius: 8px; text-align: center; color: #666; }

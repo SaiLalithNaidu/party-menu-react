@@ -1,0 +1,8 @@
+.search-bar { margin-bottom: 8px; display:flex; }
+.search-bar input {
+  width:100%;
+  padding:10px 12px;
+  border-radius:8px;
+  border:1px solid #ddd;
+  background:white;
+}
